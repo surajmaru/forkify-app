@@ -6,7 +6,7 @@ node_modules/
 .parcel-cache/
 
 # Dist folder (Parcel build output)
-# dist/
+dist/
 
 # Optional
 # .DS_Store
